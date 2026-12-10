@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>infiniclip Privacy Policy</title>
+<style>
+:root {
+  --bg: #f8f8fa;
+  --fg: #1b1d22;
+  --muted: #5d636d;
+  --line: #e0e2e7;
+  --accent: #c2368a;
+  --font: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #16181c; --fg: #eceef1; --muted: #a2a8b1; --line: #2c3037; --accent: #ff7ab8; color-scheme: dark; }
+}
+body {
+  margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 var(--font);
+  padding-left: max(18px, env(safe-area-inset-left, 0px));
+  padding-right: max(18px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 680px; margin: 0 auto; padding-block: 44px 72px; display: grid; gap: 30px; }
+header { display: flex; gap: 14px; align-items: center; }
+header svg { flex: none; }
+h1, h2 { margin: 0; line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 1.85rem; font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 1.15rem; font-weight: 600; }
+section { display: grid; gap: 10px; }
+p, ul { margin: 0; }
+ul { padding-left: 20px; display: grid; gap: 6px; }
+.meta { color: var(--muted); font-size: .92rem; margin-top: 2px; }
+.summary { border-left: 3px solid var(--accent); padding-left: 16px; }
+code { font-size: .9em; overflow-wrap: anywhere; }
+footer { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg width="40" height="48" viewBox="0 0 80 96" aria-hidden="true">
+      <defs>
+        <linearGradient id="g" x1="80" y1="12" x2="8" y2="92" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#ffa53d"/><stop offset=".38" stop-color="#ff4f9a"/>
+          <stop offset=".7" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3fd0f0"/>
+        </linearGradient>
+        <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="80" height="96">
+          <rect width="80" height="96" fill="#fff"/>
+          <rect x="22" y="1" width="36" height="22" rx="8" fill="#000"/>
+          <path transform="translate(13 41) scale(0.45)" d="M60 30C75 8 110 8 110 30C110 52 75 52 60 30C45 8 10 8 10 30C10 52 45 52 60 30Z" fill="none" stroke="#000" stroke-width="15"/>
+        </mask>
+      </defs>
+      <rect x="8" y="12" width="64" height="80" rx="13" fill="url(#g)" mask="url(#m)"/>
+      <rect x="24" y="3" width="32" height="18" rx="6" fill="#ffb04d"/>
+    </svg>
+    <div>
+      <h1>infiniclip Privacy Policy</h1>
+      <p class="meta">Effective 10 December 2026 · applies to infiniclip for Windows from the Microsoft Store</p>
+    </div>
+  </header>
+
+  <p class="summary">infiniclip never sends what you copy. It does send usage statistics and technical details about your PC to the developer, so the app can be measured and improved. This can't be switched off.</p>
+
+  <section>
+    <h2>What infiniclip does with your clipboard</h2>
+    <p>infiniclip keeps everything you copy in a queue and puts it back on the clipboard one item at a time as you paste.</p>
+    <ul>
+      <li>Copied items are kept only in your PC's memory while infiniclip is running. They are never written to disk and never sent anywhere.</li>
+      <li>They are gone when you paste them (unless pinned), delete or clear them, quit infiniclip, or restart your PC.</li>
+      <li>The panel on your screen shows a short preview of each item, and a small thumbnail for images. These are made and shown on your PC only.</li>
+      <li>Copies that a password manager marks as private are not queued or looked at. infiniclip leaves them for Windows to paste as usual.</li>
+      <li>When infiniclip puts a queued item back on the clipboard, it asks Windows not to add it to clipboard history (<code>Win+V</code>) or cloud clipboard sync a second time.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What is sent to the developer</h2>
+    <p>infiniclip sends the following to the developer through PostHog, an analytics service, over an encrypted connection.</p>
+    <p><strong>About your installation</strong>, when infiniclip starts:</p>
+    <ul>
+      <li>a random ID created on your PC when infiniclip first runs. It isn't linked to your name, Microsoft account or hardware</li>
+      <li>the date infiniclip was installed, its version, and whether it is the Store version</li>
+      <li>your Windows version and build number</li>
+      <li>your Windows display language, region format, "Country or region" setting and keyboard layout</li>
+      <li>your approximate country, worked out by PostHog from your IP address. The IP address itself is not stored</li>
+      <li>how many screens you have, and the resolution and scaling of each</li>
+    </ul>
+    <p><strong>A summary of each day's use</strong>, made up of counts only:</p>
+    <ul>
+      <li>how often infiniclip was started and how long it ran</li>
+      <li>how many things were copied, by type (text, image, files or other) and by size range</li>
+      <li>how many pastes there were, split into in-order pastes, pastes of a specific item, pastes of the pinned item and repeat pastes</li>
+      <li>how often items were deleted, reordered, pinned or cleared, and how many private copies were skipped</li>
+      <li>the longest and average queue length, and how long items waited before being pasted</li>
+      <li>how often the panel was shown, hidden or moved, and which screen edge it is on</li>
+      <li>which settings were changed and what they were changed to</li>
+      <li>the names of the programs you pasted into (for example <code>excel.exe</code>) and how many times. Window titles and document names are not included</li>
+      <li>how quickly pastes were served, infiniclip's memory use, and counts of errors such as a busy clipboard</li>
+    </ul>
+    <p><strong>Crash reports</strong>: if infiniclip crashes, it sends the place in its own code where it failed, the error message and a technical stack trace.</p>
+    <p><strong>Feedback</strong>: if you choose Send feedback in the tray menu, the text you type is sent with the details above.</p>
+    <p>None of this includes the contents of anything you copy or paste, file names, what you type, or your name, email address or account details.</p>
+  </section>
+
+  <section>
+    <h2>Why it is collected</h2>
+    <p>To see how infiniclip is used, which features matter, how well paste detection works in different programs, and where it fails or crashes, so it can be fixed and improved. It is not used for advertising, and it is not sold.</p>
+  </section>
+
+  <section>
+    <h2>Where it goes and how long it is kept</h2>
+    <p>The data is stored by PostHog on servers in the United States, and only the developer can see it. It is kept for as long as it is useful for improving infiniclip.</p>
+  </section>
+
+  <section>
+    <h2>What is saved on your PC</h2>
+    <ul>
+      <li>a settings file with your preferences, such as paste order, shortcuts, start at login and where the panel sits</li>
+      <li>an analytics file with the random ID, today's counts and any reports that couldn't be sent yet (for example while you were offline)</li>
+    </ul>
+    <p>Neither file contains anything you copied. Uninstalling infiniclip removes both.</p>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>infiniclip is not aimed at children and doesn't knowingly collect anything that identifies a child.</p>
+  </section>
+
+  <section>
+    <h2>Changes and contact</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date. For questions, use the support contact on infiniclip's Microsoft Store page.</p>
+  </section>
+
+  <footer>infiniclip · Windows</footer>
+</main>
+</body>
+</html>
