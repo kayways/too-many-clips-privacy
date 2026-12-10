@@ -60,66 +60,27 @@ footer { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--lin
     </div>
   </header>
 
-  <p class="summary">infiniclip never sends what you copy. It does send usage statistics and technical details about your PC to the developer, so the app can be measured and improved. This can't be switched off.</p>
+  <p class="summary">What you copy stays on your PC. infiniclip shares a small amount of technical and usage information with the developer, which helps find bugs and decide what to improve next.</p>
 
   <section>
-    <h2>What infiniclip does with your clipboard</h2>
-    <p>infiniclip keeps everything you copy in a queue and puts it back on the clipboard one item at a time as you paste.</p>
-    <ul>
-      <li>Copied items are kept only in your PC's memory while infiniclip is running. They are never written to disk and never sent anywhere.</li>
-      <li>They are gone when you paste them (unless pinned), delete or clear them, quit infiniclip, or restart your PC.</li>
-      <li>The panel on your screen shows a short preview of each item, and a small thumbnail for images. These are made and shown on your PC only.</li>
-      <li>Copies that a password manager marks as private are not queued or looked at. infiniclip leaves them for Windows to paste as usual.</li>
-      <li>When infiniclip puts a queued item back on the clipboard, it asks Windows not to add it to clipboard history (<code>Win+V</code>) or cloud clipboard sync a second time.</li>
-    </ul>
+    <h2>Your clipboard stays on your PC</h2>
+    <p>Copied items live only in your PC's memory while infiniclip is running. They are never saved to disk or sent anywhere, and they disappear when you paste or clear them, quit infiniclip or restart your PC. Copies that your password manager marks as private are left alone.</p>
   </section>
 
   <section>
-    <h2>What is sent to the developer</h2>
-    <p>infiniclip sends the following to the developer through PostHog, an analytics service, over an encrypted connection. It goes by way of a relay on the developer's own domain (<code>infiniclip.tankaiyuan.com</code>), which passes it straight on to PostHog and keeps nothing.</p>
-    <p><strong>About your installation</strong>, when infiniclip starts:</p>
+    <h2>Information that helps improve infiniclip</h2>
     <ul>
-      <li>a random ID created on your PC when infiniclip first runs. It isn't linked to your name, Microsoft account or hardware</li>
-      <li>the date infiniclip was installed, its version, and whether it is the Store version</li>
-      <li>your Windows version and build number</li>
-      <li>your Windows display language, region format, "Country or region" setting and keyboard layout</li>
-      <li>your approximate location (country, city, postcode area and time zone), worked out by PostHog from your IP address. The IP address itself is not stored</li>
-      <li>how many screens you have, and the resolution and scaling of each</li>
+      <li><strong>App and system details</strong>, such as the app version, your Windows version, language and region settings, and display setup, so infiniclip can be tested on the setups people actually use.</li>
+      <li><strong>General location</strong>, such as your country, so features and support can be planned for the right regions. Your IP address is not kept.</li>
+      <li><strong>Feature usage</strong>, such as which features and settings are used and which programs infiniclip works with, so the most-used parts get the most attention.</li>
+      <li><strong>Crash and error reports</strong>, so problems can be found and fixed quickly.</li>
     </ul>
-    <p><strong>A summary of each day's use</strong>, made up of counts only:</p>
-    <ul>
-      <li>how often infiniclip was started and how long it ran</li>
-      <li>how many things were copied, by type (text, image, files or other) and by size range</li>
-      <li>how many pastes there were, split into in-order pastes, pastes of a specific item, pastes of the pinned item and repeat pastes</li>
-      <li>how often items were deleted, reordered, pinned or cleared, and how many private copies were skipped</li>
-      <li>the longest and average queue length, and how long items waited before being pasted</li>
-      <li>how often the panel was shown, hidden or moved, and which screen edge it is on</li>
-      <li>which settings were changed and what they were changed to</li>
-      <li>the names of the programs you pasted into (for example <code>excel.exe</code>) and how many times. Window titles and document names are not included</li>
-      <li>how quickly pastes were served, infiniclip's memory use, and counts of errors such as a busy clipboard</li>
-    </ul>
-    <p><strong>Crash reports</strong>: if infiniclip crashes, it sends the place in its own code where it failed, the error message and a technical stack trace.</p>
-    <p><strong>Feedback</strong>: if you choose Send feedback in the tray menu, the text you type is sent with the details above.</p>
-    <p>None of this includes the contents of anything you copy or paste, file names, what you type, or your name, email address or account details.</p>
+    <p>Your installation is identified only by a random ID created on your PC. infiniclip doesn't collect your name, email address or account details.</p>
   </section>
 
   <section>
-    <h2>Why it is collected</h2>
-    <p>To see how infiniclip is used, which features matter, how well paste detection works in different programs, and where it fails or crashes, so it can be fixed and improved. It is not used for advertising, and it is not sold.</p>
-  </section>
-
-  <section>
-    <h2>Where it goes and how long it is kept</h2>
-    <p>The data is stored by PostHog on servers in the United States, and only the developer can see it. It is kept for as long as it is useful for improving infiniclip.</p>
-  </section>
-
-  <section>
-    <h2>What is saved on your PC</h2>
-    <ul>
-      <li>a settings file with your preferences, such as paste order, shortcuts, start at login and where the panel sits</li>
-      <li>an analytics file with the random ID, today's counts and any reports that couldn't be sent yet (for example while you were offline)</li>
-    </ul>
-    <p>Neither file contains anything you copied. Uninstalling infiniclip removes both.</p>
+    <h2>Who sees it</h2>
+    <p>Only the developer. It is handled by a trusted analytics provider on servers in the United States, and kept only as long as it is useful for improving infiniclip.</p>
   </section>
 
   <section>
