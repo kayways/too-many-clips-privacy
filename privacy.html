@@ -76,14 +76,14 @@ footer { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--lin
 
   <section>
     <h2>What is sent to the developer</h2>
-    <p>infiniclip sends the following to the developer through PostHog, an analytics service, over an encrypted connection.</p>
+    <p>infiniclip sends the following to the developer through PostHog, an analytics service, over an encrypted connection. It goes by way of a relay on the developer's own domain (<code>infiniclip.tankaiyuan.com</code>), which passes it straight on to PostHog and keeps nothing.</p>
     <p><strong>About your installation</strong>, when infiniclip starts:</p>
     <ul>
       <li>a random ID created on your PC when infiniclip first runs. It isn't linked to your name, Microsoft account or hardware</li>
       <li>the date infiniclip was installed, its version, and whether it is the Store version</li>
       <li>your Windows version and build number</li>
       <li>your Windows display language, region format, "Country or region" setting and keyboard layout</li>
-      <li>your approximate country, worked out by PostHog from your IP address. The IP address itself is not stored</li>
+      <li>your approximate location (country, city, postcode area and time zone), worked out by PostHog from your IP address. The IP address itself is not stored</li>
       <li>how many screens you have, and the resolution and scaling of each</li>
     </ul>
     <p><strong>A summary of each day's use</strong>, made up of counts only:</p>
