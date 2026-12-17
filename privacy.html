@@ -33,6 +33,11 @@ a { color: var(--accent); }
 ul { padding-left: 20px; display: grid; gap: 6px; }
 .meta { color: var(--muted); font-size: .92rem; margin-top: 2px; }
 .summary { border-left: 3px solid var(--accent); padding-left: 16px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-size: .88rem; font-weight: 600; padding-top: 0; }
+th:first-child, td:first-child { width: 56%; }
+th:last-child, td:last-child { padding-right: 0; }
 code { font-size: .9em; overflow-wrap: anywhere; }
 footer { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); padding-top: 16px; }
 </style>
@@ -61,42 +66,90 @@ footer { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--lin
     </svg>
     <div>
       <h1>Too Many Clips Privacy Policy</h1>
-      <p class="meta">Effective 16 December 2026 · applies to Too Many Clips for Windows from the Microsoft Store</p>
+      <p class="meta">Effective 17 December 2026 · applies to Too Many Clips for Windows from the Microsoft Store</p>
     </div>
   </header>
 
-  <p class="summary">Too Many Clips never saves what you copy. It shares a small amount of technical and usage information with the developer, which helps find bugs and decide what to improve next.</p>
+  <p>This policy explains what the Too Many Clips app for Windows collects, why, who it's shared with, and the choices you have.</p>
 
-  <section>
-    <h2>Your clipboard stays on your PC</h2>
-    <p>Copied items live only in your PC's memory while Too Many Clips is running. They are never saved to disk or sent anywhere, and they disappear when you paste or clear them, quit Too Many Clips or restart your PC. Copies that your password manager marks as private are left alone.</p>
-  </section>
-
-  <section>
-    <h2>Information that helps improve Too Many Clips</h2>
+  <section class="summary">
+    <h2>The short version</h2>
     <ul>
-      <li><strong>App and system details</strong>, such as the app version, your Windows version, language and region settings, and display setup, so Too Many Clips can be tested on the setups people actually use.</li>
-      <li><strong>General location</strong>, such as your country and city, so features and support can be planned for the right regions. Your IP address is not kept.</li>
-      <li><strong>Feature usage</strong>, such as which features and settings are used and which programs Too Many Clips works with, so the most-used parts get the most attention.</li>
-      <li><strong>Crash and error reports</strong>, so problems can be found and fixed quickly.</li>
+      <li>We collect what we need to fix problems and decide what to improve next.</li>
+      <li>The app never saves what you copy to disk and never sends it to us. It doesn't record what you type.</li>
+      <li>We do not sell your personal data. We do not show ads.</li>
+      <li>You can ask us to show, correct, export or delete your data at any time.</li>
     </ul>
-    <p>Your installation is identified only by a random ID created on your PC. Too Many Clips doesn't collect your name, email address or account details.</p>
-    <p>It's stored with PostHog, the analytics service Too Many Clips uses, in the United States, for as long as it helps improve the app. It's sent over an encrypted connection.</p>
   </section>
 
   <section>
-    <h2>Your controls</h2>
-    <p>You can turn this off in the app's settings file. Uninstalling the app also stops it, and removes the random ID and your settings from your PC.</p>
+    <h2>What happens to what you copy</h2>
+    <ul>
+      <li>Copied items are kept only in your PC's memory while the app is running. They are never saved to disk or sent anywhere.</li>
+      <li>An item leaves the queue when you paste or clear it, unless it's pinned. Everything is gone when you quit the app or restart your PC.</li>
+      <li>The app ignores copies that your password manager marks as private.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What the app collects</h2>
+    <table>
+      <thead><tr><th scope="col">Information</th><th scope="col">Why</th></tr></thead>
+      <tbody>
+        <tr><td><strong>App and system details</strong>, such as the app version, Windows version, language and region settings, and display setup</td><td>To test the app on the setups people use</td></tr>
+        <tr><td><strong>General location</strong>, such as your country and city. Your IP address is not kept.</td><td>To plan features and support for the right regions</td></tr>
+        <tr><td><strong>Feature usage</strong>, such as which features and settings you use and which programs the app works with</td><td>To work on the parts people use most</td></tr>
+        <tr><td><strong>Crash and error reports</strong></td><td>To find and fix problems quickly</td></tr>
+      </tbody>
+    </table>
+    <p>The app identifies your installation only by a random ID created on your PC. It doesn't collect your name, email address or account details.</p>
+  </section>
+
+  <section>
+    <h2>Where it's stored</h2>
+    <p>The information is sent over an encrypted connection to PostHog, the analytics service the app uses. It's stored in the United States for as long as it helps improve the app.</p>
+  </section>
+
+  <section>
+    <h2>Who we share data with</h2>
+    <p>We share data only with the service providers below, and only so they can do their job for us.</p>
+    <table>
+      <thead><tr><th scope="col">Provider</th><th scope="col">What they handle</th></tr></thead>
+      <tbody>
+        <tr><td><strong>PostHog</strong></td><td>Stores and analyses the app's usage and crash information</td></tr>
+        <tr><td><strong>Cloudflare and Akamai (Linode)</strong></td><td>Pass that information on to PostHog</td></tr>
+      </tbody>
+    </table>
+    <p>We do not sell your personal data or share it with advertisers. We will disclose data if the law requires it, or to protect our rights or the safety of others.</p>
+  </section>
+
+  <section>
+    <h2>Your rights</h2>
+    <p>Wherever you live, you can ask us to:</p>
+    <ul>
+      <li>Tell you what data we hold from your installation</li>
+      <li>Correct data that is wrong</li>
+      <li>Delete your data</li>
+      <li>Send you a copy of your data</li>
+      <li>Stop or limit how we use your data</li>
+    </ul>
+    <p>Email <a href="mailto:turtle@tankaiyuan.com">turtle@tankaiyuan.com</a> with your installation ID, which you can copy from the app's tray menu. We will respond within 30 days.</p>
+    <p>We don't know your name or email address, so this ID is the only way we can find your data. Copy it before you uninstall the app. Uninstalling stops collection, and removes the ID and your settings from your PC.</p>
   </section>
 
   <section>
     <h2>Children</h2>
-    <p>Too Many Clips is not aimed at children and doesn't knowingly collect anything that identifies a child.</p>
+    <p>The app isn't aimed at children and doesn't knowingly collect anything that identifies a child.</p>
   </section>
 
   <section>
-    <h2>Changes and contact</h2>
-    <p>If this policy changes, the new version will be posted on this page with a new effective date. For questions, or to ask what has been collected from your installation, email <a href="mailto:turtle@tankaiyuan.com">turtle@tankaiyuan.com</a>.</p>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>For any questions, email <a href="mailto:turtle@tankaiyuan.com">turtle@tankaiyuan.com</a>.</p>
   </section>
 
   <footer>Too Many Clips · Windows</footer>
